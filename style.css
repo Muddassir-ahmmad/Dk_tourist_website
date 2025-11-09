@@ -1,0 +1,242 @@
+body{
+    background-color: #F5F5F0;
+    height: 100vh;
+    overflow-x: hidden;
+}
+/* 
+.navbar-brand{
+    position: absolute;
+    left: 90%;
+}
+.nav-link{
+    display: flex;
+    justify-content: center;
+}
+.nav-link:hover{
+    font-size: larger;
+    transition: 03ms; */
+/* } */
+.carousel-slide img {
+  width: 100%;       /* always full width */
+  height: 400px;     /* fixed height */
+  object-fit: fill; /* crops/resizes nicely */
+}
+
+.name-user{
+    padding:15px ;
+    font-size: larger;
+    position: relative;
+    left: 450px;
+    color: black;
+}
+.name{
+    display: flex;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #cfc9bf;
+}
+.navli.hover{
+    font-weight: 600;
+}
+.logout{
+    position: relative;
+    right: 450px;
+}
+
+.t2{
+    padding: 15px;
+}
+.navli{
+        color: black;
+        text-decoration: none;
+        padding: 15px;
+}
+.ho:hover {
+    font-size: medium;
+}
+
+#t1{
+    font-size: 25px;
+
+}
+.ti{
+    height: 120px;
+    width: auto;
+    text-align: center;
+    background-color:#647FBC ;
+}
+.tit{
+    font-family:Merienda;
+    padding-top: 15px;
+        color: white;
+        text-shadow: #647FBC;
+
+}
+.titu{
+  margin: 0;
+  position: relative;
+  left:120px;
+  font-family:Oooh;
+  font-size: 20px;
+
+
+}
+
+.carousel-item img {
+  padding-bottom: 10px;
+  height: 500px;
+  object-fit: fill; 
+  padding-bottom: 30px;
+}
+
+.carousel-item img {
+  padding-bottom: 10px;
+  height: 500px;
+  object-fit: fill; 
+  padding-bottom: 30px;
+}
+
+.t1{
+    background-color: #5D866C;
+    border-radius: 10px;
+    padding: 5px;
+    text-align: left;
+    margin: 5px;
+    font-family: monospace;
+}
+.t2{
+    padding: 10px;
+    margin: 10px;
+    font-size: 18px;
+    font-family:  Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #C2A68C;
+    border-radius: 10px;
+
+}
+.about-1{
+    width: 100%;
+    display: flex;
+    height: 600px;
+}
+.about-dk{
+    text-align: justify;
+    width: 50%;
+    height: 600px;
+    flex: 1;
+
+}
+
+
+.about-map{
+    flex: 1;
+
+}
+iframe{
+    margin-top:30px;
+    padding-top: 50px;
+    height: 600;
+    width: 100%;
+    object-fit: fill;
+
+}
+
+
+.footer{
+    margin: 10px;
+    padding-top: 30px;
+    width: 100%;
+    height: 200PX;
+    background-color:#212529;
+}
+
+.toremove{
+    display: ;
+}
+
+.footer-link{
+    display: flex;
+    justify-content: center;
+    
+    
+
+}
+
+.foor-l{
+    padding-left: 20px;
+    text-decoration: none;
+    color: white;
+    
+}
+.txts{
+    text-align: center;
+    color: white;
+    font-size: small;
+}
+.inpp{
+    display: flex;
+    justify-content: center;
+    
+}
+.inpp1{
+    width: 400px;
+    border-radius: 5px;
+    height: 35px;
+
+}
+.inpp1:focus{
+    border-color: #2575fc;
+      outline: none;
+      box-shadow: 0 0 6px rgba(37, 117, 252, 0.4);
+}
+/* .inpp1:click{
+    color: balck;
+    background-color: #C2A68C;
+} */
+.inpp2{
+    margin-left: 5px;
+    border-radius: 5px;
+    color: black;
+    width: 60px;
+
+}
+.footere{
+    text-align: center;
+    color: white;
+
+}
+.about-1 {
+  background: linear-gradient(135deg, #cce5ff, #99ccff); /* gradient for soft look */
+  color: #1a1a1a;       /* dark readable text */
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* nice depth */
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Title styling */
+.about-1 h2 {
+  background: linear-gradient(90deg, #0047ab, #0073e6);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-1 p:hover {
+  color: #0d457c;
+  transition: 0.3s;
+}
+.toadd{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    display: none;
+}
+.logout{
+    background-color: rgb(169, 120, 30);
+    border-radius: 10px;
+    color: white;
+    height: 50px;
+}

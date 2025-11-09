@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Kambala Festival",
+    "date": "2025-12-15",
+    "location": "Mangalore",
+    "description": "Traditional buffalo race held in water-filled paddy fields."
+  },
+  {
+    "id": 2,
+    "name": "Mangalore Dasara",
+    "date": "2025-10-02",
+    "location": "Mangalore",
+    "description": "Grand celebration at Kudroli Gokarnath Temple with lights, processions, and music."
+  },
+  {
+    "id": 3,
+    "name": "Kodial Theru (Car Festival)",
+    "date": "2025-02-10",
+    "location": "Mangalore",
+    "description": "Annual temple chariot festival held at Sri Venkataramana Temple, Car Street."
+  },
+  {
+    "id": 4,
+    "name": "Monti Fest",
+    "date": "2025-09-08",
+    "location": "Mangalore",
+    "description": "Catholic harvest festival celebrating Mother Mary’s birthday with family feasts."
+  },
+  {
+    "id": 5,
+    "name": "Karavali Utsav",
+    "date": "2025-01-05",
+    "location": "Mangalore",
+    "description": "Cultural and food festival highlighting coastal Karnataka’s traditions and art."
+  },
+  {
+    "id": 6,
+    "name": "Mosaru Kudike",
+    "date": "2025-08-20",
+    "location": "Mangalore",
+    "description": "Krishna Janmashtami celebration with human pyramids and community games."
+  },
+  {
+    "id": 7,
+    "name": "Ullal Uroos",
+    "date": "2025-03-15",
+    "location": "Ullal, Mangalore",
+    "description": "Islamic festival celebrated at Sayyid Madani Dargah, attracting devotees from across the region."
+  },
+  {
+    "id": 8,
+    "name": "Bhoota Kola",
+    "date": "2025-12-25",
+    "location": "Mangalore",
+    "description": "Traditional spirit worship ceremony unique to Tulu Nadu."
+  },
+  {
+    "id": 9,
+    "name": "Pilivesha (Tiger Dance)",
+    "date": "2025-10-03",
+    "location": "Mangalore",
+    "description": "Folk dance performed during festivals where men paint themselves as tigers."
+  },
+  {
+    "id": 10,
+    "name": "Navaratri Utsav at Kudroli Temple",
+    "date": "2025-10-05",
+    "location": "Mangalore",
+    "description": "Nine-day celebration at Kudroli Temple with lights, music, and rituals."
+  }
+]

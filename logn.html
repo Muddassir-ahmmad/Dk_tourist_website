@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Merienda:wght@400;700&family=Oooh+Baby&display=swap');
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Header Section */
+    .ti {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 120px;
+      width: 100%;
+      background-color: #647FBC;
+      text-align: center;
+    }
+
+    .tit {
+      font-family: 'Merienda', cursive;
+      color: white;
+      margin: 5px 0;
+      font-size: 28px;
+    }
+
+    .titu {
+        padding-left: 70px;
+      font-family: serif;
+      font-size: 20px;
+      margin: 0;
+      color: #f0f0f0;
+    }
+
+    /* Form Section */
+    form {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      width: 320px;
+      margin-top: 30px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .form-label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .form-control:focus {
+      border-color: #2575fc;
+      outline: none;
+      box-shadow: 0 0 6px rgba(37, 117, 252, 0.4);
+    }
+
+    .form-text {
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .form-check {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .form-check-input {
+      margin-right: 8px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 10px;
+      background: #2575fc;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1a5edb;
+    }
+  </style>
+</head>
+<body>
+  <div class="ti">
+    <h1 class="tit">Discover Dakshina Kannada</h1>
+    <h4 class="titu">Your Digital Travel Buddy</h4>
+  </div>
+
+  <form id="loginForm">
+    <h2>Who Are You</h2>
+    <div class="mb-3">
+      <label for="exampleInputName" class="form-label">Your Name</label>
+      <input type="text" class="form-control" id="exampleInputName" required>
+      <div class="form-text">We'll never share your details with anyone else.</div>
+    </div>
+    <div class="mb-3">
+      <label for="exampleInputEmail1" class="form-label">Email</label>
+      <input type="email" class="form-control" id="exampleInputEmail1" required>
+    </div>
+    <div class="mb-3 form-check">
+      <input type="checkbox" class="form-check-input" id="exampleCheck1" required>
+      <label class="form-check-label" for="exampleCheck1">Remember me</label>
+    </div>
+    <button type="submit" class="btn">Submit</button>
+  </form>
+
+  <script>
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // prevent form from reloading the page
+
+    const name = document.getElementById("exampleInputName").value.trim();
+
+    if(name) {
+        localStorage.setItem("username", name);
+
+        window.location.href = "homepage.html";
+    } else {
+        alert("Please enter your name!");
+    }
+});
+</script
+</body>
+</html>

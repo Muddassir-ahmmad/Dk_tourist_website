@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "name": "Panambur Beach",
+    "category": "Beach",
+    "description": "A beautiful beach famous for sunsets and festivals.",
+    "image_url": "destination/padambur.png",
+    "link":"https://www.youtube.com/watch?v=e8jkbR7ffWc"
+  },
+  {
+    "id": 2,
+    "name": "Dharmasthala Temple",
+    "category": "Temple",
+    "description": "A historic temple and cultural landmark.",
+    "image_url": "destination/dsthala.png",
+    "link":"https://www.youtube.com/watch?v=wW8IfSv7H_Y"
+
+  },
+  {
+    "id": 3,
+    "name": "Kudremukh",
+    "category": "Trekking",
+    "description": "A lush green mountain range, famous for trekking trails.",
+    "image_url": "destination/kudremuka.png",
+    "link":"https://www.youtube.com/watch?v=SFS1UgKw7i4"
+  },
+  {
+    "id": 4,
+    "name": "St. Aloysius Chapel",
+    "category": "Church",
+    "description": "Famous chapel with Italian paintings adorning the walls.",
+    "image_url": "destination/staloy.png",
+    "link":"https://www.youtube.com/watch?v=jbuvw7sZi9w"
+  },
+  {
+    "id": 5,
+    "name": "Sasihithlu Beach",
+    "category": "Beach",
+    "description": "A peaceful beach, ideal for surfing and relaxing.",
+    "image_url": "destination/Sasihithlu Beach.png",
+    "link":"https://www.youtube.com/watch?v=xTUaYPEyaRE"
+  },
+  {
+    "id": 6,
+    "name": "Ullal Juma Masjid",
+    "category": "Mosque ",
+    "description": "Sizable mosque featuring multiple minarets & golden domes, plus elaborate tilework.",
+    "image_url": "destination/ullal.png",
+    "link":"https://www.youtube.com/watch?v=7wv_JaAHDGc"
+  },
+  {
+    "id": 7,
+    "name": "Sulthan Bathery",
+    "category": "fort",
+    "description": "Sunset viewing is popular at these remains of an 18th-century watchtower on the water.",
+    "image_url": "destination/sultahn.png",
+    "link":"https://www.youtube.com/watch?v=l_vjUKzbQe4"
+  },
+  {
+    "id": 8,
+    "name": "Pilikula Nisargadhama",
+    "category": "Zoo",
+    "description": "An eco-education and tourism development project aimed at conserving the bio-diversity and heritage of the region. ",
+    "image_url": "destination/Pilikula Nisargadhama.png",
+    "link":"https://www.youtube.com/watch?v=g6XEmNxHt3o"
+  }
+]

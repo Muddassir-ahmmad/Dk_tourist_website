@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Ocean View Hotel",
+    "location": "Mangalore",
+    "price_per_night": 2500,
+    "rating": 4.5,
+    "image_url": "./hotel/ocean.png"
+  },
+  {
+    "id": 2,
+    "name": "Hilltop Resort",
+    "location": "Charmadi",
+    "price_per_night": 4000,
+    "rating": 4.8,
+    "image_url": "hotel/hilltop.webp"
+  },
+  {
+    "id": 3,
+    "name": "Vivanta Mangalore",
+    "location": "Mangalore",
+    "price_per_night": 11500,
+    "rating": 4.5,
+    "image_url":  "hotel/Vivanta.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Hotel Sai Palace Navaratna",
+    "location": "Mangalore",
+    "price_per_night": 6000,
+    "rating": 4.6,
+    "image_url": "hotel/saiplace.png"
+  },
+  {
+    "id": 5,
+    "name": "Hotel Rays Inn",
+    "location": "Belthangady",
+    "price_per_night": 2500,
+    "rating": 4.2,
+    "image_url": "hotel/Hotel Rays Inn.png"
+  },
+  {
+    "id": 6,
+    "name": "HotelBMS",
+    "location": "Charmadi",
+    "price_per_night": 5000,
+    "rating": 4.7,
+    "image_url": "hotel/HotelBms.png"
+  }
+]

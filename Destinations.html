@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Destinations</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    #destinations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: scale(1.05); }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .card h2 { margin: 10px 0 5px; color: #0077b6; }
+    .card p { color: #555; }
+    .card button {
+      background: #bfaacf;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background 0.3s;
+    }
+    .logout{
+    background-color: rgb(169, 120, 30);
+    border-radius: 10px;
+    color: white;
+    padding-left: 15px;
+    height: 30px;
+}
+  </style>
+</head>
+<body>
+   
+    
+   <div class="name">
+    <a href="./logn.html" class="navli logout"><p class="" >logout</p></a>
+        <a href="./homepage.html" class="navli"><p class="ho" >Home</p></a>
+        <a href="./hotel.html" class="navli"><p class="ho"  >Hotel</p></a>
+       <a href="./event.html" class="navli"> <p class="ho" >Event</p></a>
+        <a href="./Destinations.html"class="navli"><p class="ho" >Destination</p></a>
+        <p class="  name-user">hello</p>
+    </div>
+     <h1 style="color:#0077b6">Destinations</h1>
+
+  <div id="destinations"></div>
+<div class="footer">
+    <div class="footer-link">
+    <a class="foor-l"><p>Home</p></a>
+    <a class="foor-l"><p>Hotel</p></a>
+    <a class="foor-l"><p>Event</p></a>
+    <a class="foor-l"><p>Destination</p></a>
+</div>
+<div class="toremove">
+ <div class="txts">
+<h5> Need to contact us ...!</h5>
+</div>   
+<div class="inpp">
+    <input type="text" placeholder="enter your email" class="inpp1">
+    <button class="inpp2">submit</button>
+</div></div>
+<div class="toadd">
+    <p>we will hit you back shortly</p>
+</div>
+
+<hr style="color: white;">
+
+<div >
+    <p class="footere">© 2025 Company, Inc</p>
+
+</div>
+  <script>
+    fetch("destinations.json")
+      .then(res => res.json())
+      .then(data => {
+        let container = document.getElementById("destinations");
+        data.forEach(dest => {
+          let div = document.createElement("div");
+          div.classList.add("card");
+          div.innerHTML = `
+            <img src="${dest.image_url}" alt="${dest.name}">
+            <h2>${dest.name}</h2>
+            <p>${dest.description}</p>
+            <p><b>Category:</b> ${dest.category}</p>
+            <a href=${dest.link}><button>Know About Destination</button>
+          `;
+          container.appendChild(div);
+        });
+      })
+      .catch(err => console.error("Error:", err));
+  </script>
+  
+  <script>
+    window.onload = function() {
+      const name = localStorage.getItem("username"); // get saved name
+      if(name){
+        document.querySelector(".name-user").textContent ="hello "+ name;
+      } else {
+        document.querySelector(".name-user").textContent = "Guest";
+      }
+    };
+  </script>
+
+</body>
+</html>
