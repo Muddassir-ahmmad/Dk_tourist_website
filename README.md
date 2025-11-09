@@ -1,68 +1,54 @@
+Dakshina Kannada Tourist Website
 
+This is a practice project built using HTML, CSS, and JavaScript. The goal is to explore basic web development skills while creating a simple website that showcases popular tourist places in Dakshina Kannada.
 
-# Dakshina Kannada Tourist Website
+Overview
 
-A lightweight, fully client-side tourism showcase for **Dakshina Kannada**, engineered using **HTML**, **CSS**, and **JavaScript**. This website acts as a streamlined digital touchpoint for visitors looking to explore destinations, culture, and experiences across the region.
+The site displays a set of tourist locations with images and descriptions. It focuses on clean layout, basic styling, and simple JavaScript-based interactivity.
 
-## Overview
+Features
 
-The platform delivers a curated, mobile-responsive interface that highlights key tourist attractions with rich visuals and simple UI flows. The site is designed for discoverability, ease of use, and scalable content additions.
+Static pages for major tourist spots
 
-## Features
+Basic responsive layout
 
-* **Destination Listings:** Detail pages for major tourist spots across Dakshina Kannada.
-* **Responsive UI:** Optimized for desktop and mobile using modern CSS techniques.
-* **Interactive Elements:** JavaScript-driven navigation, dynamic sections, and user-friendly interactions.
-* **Modular Architecture:** HTML components, organized styling, and clean script layers for quick iteration.
-* **Fast and Lightweight:** No external frameworks; minimal load times.
+Simple navigation
 
-## Tech Stack
+Lightweight and runs entirely on the browser
+-----------------------------------------
 
-* **HTML5** – Structure and page templates
-* **CSS3** – Styling, layout, responsiveness
-* **JavaScript (Vanilla)** – Interactivity and DOM manipulation
+Tech Stack
 
-## Project Structure
+HTML
 
-```
+CSS
+
+JavaScript
+---------------------------------------------
+How to Run
+
+Download or clone the repository.
+
+Open login.html in any web browser.
+
+No setup or installation required.
+
+Project Structure
 /
 ├── index.html
 ├── /css
 │   └── styles.css
 ├── /js
 │   └── script.js
-├── /images
-│   └── (all asset images)
-└── README.md
-```
+└── /images
 
-## How to Run
+Purpose of This Project
 
-1. Clone the repository:
-   `git clone https://github.com/<your-username>/Dk_tourist_website.git`
-2. Open `index.html` in a browser.
-3. No build steps or dependencies required.
+Practice HTML structure
 
-## Future Enhancements
+Practice CSS styling and layout
 
-* Add region-wise filtering for tourist spots
-* Integrate a lightweight backend or JSON store for dynamic content
-* Add animations and improved user flows
-* Introduce multi-language support
+Practice basic DOM manipulation
 
-## Contribution Guidelines
+Learn how to organize files in a small web project
 
-Pull requests are welcome. Ensure changes align with the existing structure and maintain clean, readable code.
-
-## License
-
-This project is released under the **MIT License**.
-
----
-
-If you want, I can also generate:
-
-* A professional project description for GitHub
-* A logo
-* A landing-page hero tagline
-* A full documentation site structure
